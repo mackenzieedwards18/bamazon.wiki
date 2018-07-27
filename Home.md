@@ -1,1 +1,1 @@
-![](app1) Welcome to the bamazon wiki!
+![](app1.png) Welcome to the bamazon wiki!
